@@ -153,3 +153,37 @@ footer {
   border-top: 1px solid var(--kenarlik);
   background-color: var(--ana-acik);
 }
+/* Duyarlı İlan Izgarası ve Kartlar */
+#durum {
+  font-weight: 600;
+  color: var(--ikincil-metin);
+  margin-bottom: 1rem;
+}
+
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.kart {
+  background-color: var(--kart-zemin);
+  border: 1px solid var(--kenarlik);
+  border-radius: 8px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.kart h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.kart p {
+  margin: 0;
+}
