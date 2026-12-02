@@ -187,3 +187,30 @@ footer {
 .kart p {
   margin: 0;
 }
+/* Süzgeç ve Arama Alanı */
+.suzgecler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.suzgecler div {
+  flex: 1 1 220px;
+}
+
+.suzgecler label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.suzgecler select,
+.suzgecler input {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 6px;
+  font: inherit;
+  background-color: #ffffff;
+}
