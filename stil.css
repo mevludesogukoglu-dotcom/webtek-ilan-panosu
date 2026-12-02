@@ -1,0 +1,155 @@
+:root {
+  --ton: 351;
+  --ana: hsl(var(--ton) 60% 35%);
+  --ana-koyu: hsl(var(--ton) 65% 25%);
+  --ana-acik: hsl(var(--ton) 45% 95%);
+  --zemin: #fafafa;
+  --kart-zemin: #ffffff;
+  --metin: #1f2428;
+  --ikincil-metin: #555e67;
+  --kenarlik: #d8dee4;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--metin);
+  background-color: var(--zemin);
+}
+
+header {
+  background-color: var(--ana);
+  color: #ffffff;
+  padding: 1.25rem 1.5rem;
+}
+
+header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.75rem;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2, h3 {
+  color: var(--ana);
+}
+
+a {
+  color: var(--ana);
+}
+
+/* Başvuru Formu */
+#basvuru {
+  background-color: var(--kart-zemin);
+  border: 1px solid var(--kenarlik);
+  border-radius: 8px;
+  padding: 1.5rem;
+  max-width: 560px;
+}
+
+#basvuru div {
+  margin-bottom: 1rem;
+}
+
+#basvuru label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+#basvuru input[type="text"],
+#basvuru input[type="email"],
+#basvuru input[type="tel"],
+#basvuru input[type="url"],
+#basvuru select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 6px;
+  font: inherit;
+  background-color: #ffffff;
+}
+
+#basvuru input[type="checkbox"] {
+  margin-right: 0.5rem;
+}
+
+#basvuru input[type="checkbox"] + label {
+  display: inline;
+  font-weight: 400;
+}
+
+#basvuru input:user-invalid,
+#basvuru select:user-invalid {
+  border-color: #c0392b;
+}
+
+#basvuru input:user-valid,
+#basvuru select:user-valid {
+  border-color: #2e7d32;
+}
+
+button {
+  background-color: var(--ana);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.65rem 1.25rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--ana-koyu);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ana);
+  outline-offset: 2px;
+}
+
+#basvuru-ileti {
+  font-weight: 600;
+  color: var(--ana);
+  min-height: 1.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--ikincil-metin);
+  border-top: 1px solid var(--kenarlik);
+  background-color: var(--ana-acik);
+}
