@@ -214,3 +214,29 @@ footer {
   font: inherit;
   background-color: #ffffff;
 }
+/* Adım 7: Başvuracaklarım Sayacı ve Kart Düğmesi */
+.baslik-satiri {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.baslik-satiri h2 {
+  margin: 0;
+}
+
+#liste-sayisi {
+  font-weight: 600;
+  color: var(--ana);
+  background-color: var(--ana-acik);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+}
+
+.basvur {
+  margin-top: auto;
+  align-self: flex-start;
+}
